@@ -1,0 +1,6 @@
+{
+  "name": "B.Sc. Syllabus Viewer - NEP Pattern",
+  "description": "Comprehensive NEP 2020 syllabus viewer, course credit explorer, unit breakdowns, and AI study assistant for B.Sc. Computer Science & Data Science (KBC North Maharashtra University Jalgaon).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
